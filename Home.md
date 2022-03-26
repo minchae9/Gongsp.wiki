@@ -6,6 +6,8 @@ Welcome to the Gongsp wiki!
 
 [Service Architecture](Service-Architecture) 🗺
 
+[RESTful API](REST-API) 🎨
+
 [File Structure](File-Structure) 🕸
 
 [My Role in the Project](My-Role) 🍭
