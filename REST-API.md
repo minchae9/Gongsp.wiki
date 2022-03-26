@@ -43,8 +43,6 @@
 | S-007 |  | PATCH | /{study-seq}/room | 스터디 퇴실 |
 | S-008 |  | GET | /{study-seq}/ban/{user-email} | 일시방출 누적횟수 확인 |
 | S-009 |  | PATCH | /{study-seq}/ban/{user-email} | 스터디원 일시방출 하기 |
-| S-010 |  | DELETE | /{study-seq}/application | 스터디 신청 취소 |
-| L-001 | /logs | GET |  | 오늘의 공부 시간 조회 |
 | M-001 | /meetings | GET | ?page=&type=&key= | 자유열람실 목록 조회 |
 | M-002 |  | POST |  | 자유열람실 생성 |
 | M-003 |  | GET | /{meeting-seq} | 자유열람실 상세조회 |
