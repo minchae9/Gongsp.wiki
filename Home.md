@@ -1,11 +1,11 @@
 Welcome to the Gongsp wiki!
 
-[Introduction](introduction) 🎀
+[Introduction](Introduction) 🎀
 
-[Members](members) 👭
+[Members](Members) 👭
 
-[Service Architecture](service-architecture) 🗺
+[Service Architecture](Service-Architecture) 🗺
 
-[File Structure](file-structure) 🕸
+[File Structure](File-Structure) 🕸
 
-[My Role in the Project](my-role) 🍭
+[My Role in the Project](My-Role) 🍭
